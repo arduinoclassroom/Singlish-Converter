@@ -15,11 +15,11 @@ void setup() {
   while (!Serial && millis() < 3000) {}
 
   SinglishOptions casual;                         // the default
-  show("Casual:       ", casual);                 // ayubovan shri lanka
+  show("Casual:       ", casual);                 // ayubovan Sri Lanka (Uno, Nano: shri lanka)
 
   SinglishOptions phonetic;
   phonetic.style = SinglishStyle::Phonetic;       // keeps long vowels
-  show("Phonetic:     ", phonetic);               // aayuboovan shrii lankaa
+  show("Phonetic:     ", phonetic);               // aayuboovan Sri Lanka (Uno, Nano: shrii lankaa)
 
   SinglishOptions names;
   names.wForVa = true;                            // ව as "w"
@@ -28,7 +28,11 @@ void setup() {
 
   SinglishOptions marked;
   marked.unknown = '?';                           // show where emoji etc. were
-  show("Unknown as ?: ", marked);                 // ayubovan shri lanka ?
+  show("Unknown as ?: ", marked);                 // ayubovan Sri Lanka ?
+
+  SinglishOptions letters;
+  letters.placeNames = false;                     // no "Colombo" for කොළඹ
+  show("No places:    ", letters);                // ayubovan shri lanka
 
   // Make an option the default for every convert() call.
   Singlish::setDefaultOptions(names);

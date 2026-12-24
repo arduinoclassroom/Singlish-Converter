@@ -12,6 +12,5 @@ jobs:
       - uses: actions/checkout@v5
       - uses: arduino/arduino-lint-action@v3
         with:
-          # "submit" until Singlish Converter is in Library Manager; then change to "update".
-          library-manager: submit
+          library-manager: update   # already in Library Manager
           compliance: specification   # the library name has a space: allowed, but strict flags it

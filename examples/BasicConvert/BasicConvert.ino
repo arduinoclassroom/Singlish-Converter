@@ -8,7 +8,7 @@ const char* const samples[] = {
   "ආයුබෝවන්",
   "ශ්‍රී ලංකා",
   "සිංහල භාෂාව",
-  "කොළඹ නගරය",
+  "කොළඹ නගරය",               // "Colombo nagaraya" (Uno, Nano: "kolamba nagaraya")
   "අලුත් කතාව - Episode 12",
 };
 
